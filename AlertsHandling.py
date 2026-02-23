@@ -46,7 +46,7 @@ windows=driver.window_handles
 for win in windows:
     if win != parent:
         driver.switch_to.window(win)
-time.sleep(5)
+time.sleep(3)
 driver.find_element(By.XPATH, ".//span[contains(text(),'Downloads')]").click()
 #WebDriverWait(driver,10).until(EC.element_to_be_clickable((By.XPATH,"//span[contains(text(),'Downloads')]"))).click()
 
